@@ -1,0 +1,1001 @@
+id,wilaya,product,amount,date,category,customer_age
+1,Guelma,Kitchen Tools,102016,2024-02-27,Home,25
+2,Tindouf,Laptop,72250,2024-09-08,Home,31
+3,Guelma,Electronics,142975,2023-01-16,Education,27
+4,Tamanrasset,Shoes,26735,2023-09-02,Tech,45
+5,Annaba,Kitchen Tools,51389,2024-07-18,Home,53
+6,Khenchela,Shoes,57083,2024-04-16,Beauty,26
+7,Ouargla,Books,55525,2024-10-08,Sports,27
+8,Tipaza,Clothes,22218,2024-07-18,Fashion,57
+9,Béchar,Cosmetics,86632,2024-05-25,Food,25
+10,Bordj Bou Arreridj,Kitchen Tools,77429,2024-08-11,Beauty,52
+11,Chlef,Clothes,20262,2023-09-09,Sports,34
+12,Constantine,Sports Gear,131002,2023-04-19,Food,65
+13,Béchar,TV,1805,2024-02-18,Beauty,59
+14,Bordj Bou Arreridj,Books,93483,2024-03-18,Food,35
+15,El Tarf,Books,141408,2023-12-02,Tech,27
+16,Skikda,Cosmetics,22490,2023-05-26,Sports,21
+17,Tlemcen,Books,29836,2024-02-15,Fashion,24
+18,Médéa,Groceries,53416,2024-02-22,Fashion,37
+19,Tébessa,Groceries,99651,2024-08-05,Sports,49
+20,Médéa,TV,80819,2023-01-18,Food,49
+21,Constantine,Perfume,65996,2023-07-03,Food,54
+22,Tipaza,TV,117627,2023-12-18,Beauty,58
+23,Tizi Ouzou,Headphones,78821,2023-07-01,Sports,33
+24,Sétif,Headphones,67313,2024-02-13,Fashion,35
+25,Biskra,Kitchen Tools,33035,2024-04-02,Education,32
+26,Bordj Bou Arreridj,Clothes,116381,2023-05-24,Sports,28
+27,Mascara,Smartwatch,9458,2023-12-01,Tech,23
+28,Batna,Kitchen Tools,18023,2023-10-09,Sports,37
+29,Jijel,Groceries,7051,2024-07-03,Home,21
+30,Biskra,Laptop,107482,2024-07-10,Fashion,58
+31,Adrar,Cosmetics,144395,2023-07-25,Food,62
+32,Batna,Electronics,26379,2024-03-29,Sports,48
+33,Béjaïa,Cosmetics,13719,2024-03-04,Beauty,51
+34,Ghardaïa,Smartwatch,6635,2024-09-14,Tech,60
+35,M'Sila,TV,80077,2024-01-19,Education,25
+36,Oum El Bouaghi,TV,126314,2023-07-27,Education,37
+37,Laghouat,Kitchen Tools,64908,2024-03-10,Fashion,38
+38,Sidi Bel Abbès,Sports Gear,110476,2024-12-06,Beauty,22
+39,El Oued,Perfume,94989,2024-11-08,Fashion,36
+40,Guelma,Smartwatch,59034,2023-02-16,Beauty,42
+41,Guelma,Smartwatch,24211,2024-05-14,Sports,37
+42,Bordj Bou Arreridj,Headphones,47213,2023-12-30,Fashion,58
+43,Adrar,Shoes,129038,2023-12-09,Home,43
+44,El Tarf,Shoes,37025,2024-09-11,Fashion,32
+45,Ghardaïa,Electronics,81382,2023-03-18,Food,35
+46,Boumerdès,Shoes,114273,2023-07-16,Fashion,45
+47,Guelma,Sports Gear,79274,2023-12-30,Home,30
+48,Bordj Bou Arreridj,Smartphone,73827,2024-02-17,Beauty,63
+49,Médéa,TV,137890,2024-10-28,Tech,54
+50,Mostaganem,TV,109931,2023-04-07,Home,39
+51,Skikda,Smartwatch,39762,2023-02-14,Education,42
+52,El Tarf,Smartphone,28600,2023-03-11,Tech,48
+53,Sidi Bel Abbès,Books,88833,2023-12-06,Home,23
+54,Béchar,Laptop,38644,2023-11-08,Tech,24
+55,Ouargla,TV,149430,2024-04-30,Home,42
+56,Souk Ahras,Groceries,25526,2023-02-09,Tech,35
+57,Bordj Bou Arreridj,Laptop,132985,2023-11-19,Education,33
+58,Souk Ahras,Headphones,39287,2024-10-03,Sports,53
+59,Khenchela,TV,83830,2024-07-29,Food,31
+60,El Bayadh,Smartphone,140919,2024-08-16,Fashion,20
+61,Béchar,Groceries,26993,2024-08-05,Education,25
+62,Djelfa,Kitchen Tools,5827,2023-06-03,Food,27
+63,Mila,Laptop,135694,2023-02-15,Beauty,52
+64,Tindouf,Smartphone,84373,2024-03-26,Education,64
+65,Annaba,Smartphone,146664,2024-02-02,Beauty,61
+66,Souk Ahras,Smartphone,82715,2024-01-21,Food,64
+67,Jijel,Smartwatch,143705,2024-03-01,Food,48
+68,Boumerdès,Books,65657,2024-08-28,Tech,58
+69,Tindouf,Kitchen Tools,56749,2023-11-18,Tech,43
+70,Annaba,Sports Gear,78768,2024-10-19,Tech,48
+71,Mascara,Cosmetics,81099,2023-01-21,Tech,47
+72,Annaba,Kitchen Tools,28299,2024-02-04,Tech,27
+73,Illizi,Shoes,36996,2023-06-06,Home,36
+74,Batna,Kitchen Tools,62005,2024-11-17,Beauty,65
+75,Ouargla,Laptop,131955,2023-07-03,Home,33
+76,Adrar,Headphones,31771,2023-12-17,Education,58
+77,Tindouf,Kitchen Tools,116010,2023-01-16,Education,65
+78,Oran,Cosmetics,93553,2023-03-20,Food,42
+79,Souk Ahras,Smartphone,110620,2023-04-12,Home,47
+80,Khenchela,Shoes,65994,2023-12-05,Fashion,26
+81,Souk Ahras,Sports Gear,5649,2024-04-24,Sports,49
+82,Alger,Shoes,57629,2023-07-27,Sports,55
+83,Batna,Smartphone,6713,2024-12-11,Beauty,36
+84,Batna,Shoes,105093,2023-07-31,Beauty,57
+85,Mascara,Perfume,19450,2023-02-12,Tech,26
+86,Tébessa,Laptop,98014,2023-01-24,Home,63
+87,El Oued,Sports Gear,92877,2024-12-13,Education,20
+88,Tindouf,Electronics,118585,2024-04-21,Beauty,34
+89,Oran,Clothes,16481,2024-10-23,Home,37
+90,Guelma,TV,7304,2023-03-13,Sports,34
+91,Blida,Headphones,131508,2024-03-01,Fashion,57
+92,Saïda,Headphones,125343,2023-07-12,Education,59
+93,Tindouf,Laptop,18320,2023-07-30,Fashion,59
+94,Biskra,Laptop,39628,2023-08-23,Beauty,43
+95,Médéa,Headphones,75500,2024-03-14,Fashion,56
+96,Guelma,Kitchen Tools,91438,2024-04-15,Fashion,22
+97,Annaba,Sports Gear,33641,2023-10-09,Food,37
+98,Guelma,Shoes,87473,2023-03-07,Education,36
+99,Relizane,Books,33009,2024-12-19,Home,43
+100,Ghardaïa,Laptop,63355,2023-09-12,Tech,54
+101,Alger,Shoes,48691,2024-09-30,Fashion,30
+102,Jijel,Cosmetics,25828,2024-12-17,Tech,64
+103,Béjaïa,Laptop,8626,2024-06-18,Education,36
+104,Mila,Shoes,91099,2023-12-06,Fashion,22
+105,Sidi Bel Abbès,Groceries,4783,2023-06-03,Beauty,58
+106,Souk Ahras,TV,80527,2023-06-03,Fashion,50
+107,Illizi,Cosmetics,145275,2024-05-17,Sports,62
+108,Chlef,Shoes,90290,2023-09-29,Sports,41
+109,Annaba,Books,76421,2024-12-01,Tech,53
+110,Bordj Bou Arreridj,Groceries,124823,2023-06-11,Beauty,36
+111,Aïn Defla,Sports Gear,5377,2024-03-30,Tech,38
+112,El Tarf,Groceries,119496,2024-01-22,Food,30
+113,Sidi Bel Abbès,Kitchen Tools,74944,2023-09-02,Home,65
+114,Mila,Smartphone,72031,2023-03-21,Home,34
+115,Annaba,Smartwatch,45378,2023-11-01,Beauty,63
+116,Mascara,Groceries,104951,2023-09-29,Fashion,42
+117,Boumerdès,Electronics,56203,2024-08-11,Beauty,30
+118,Naâma,Smartphone,38955,2023-03-19,Food,65
+119,El Tarf,Clothes,134014,2024-10-07,Sports,54
+120,Jijel,Laptop,146082,2024-09-02,Food,47
+121,Ouargla,Laptop,31536,2023-07-25,Fashion,63
+122,Adrar,Electronics,58738,2024-04-07,Home,52
+123,Mostaganem,Cosmetics,101712,2023-05-13,Fashion,60
+124,M'Sila,Clothes,123684,2024-08-12,Beauty,32
+125,Mila,Kitchen Tools,82628,2023-10-14,Tech,28
+126,Jijel,Smartwatch,57036,2024-10-22,Beauty,43
+127,El Oued,Smartphone,26661,2023-05-20,Sports,39
+128,Alger,Perfume,64428,2023-05-23,Beauty,38
+129,El Tarf,Laptop,95792,2024-06-21,Sports,62
+130,Naâma,Laptop,59740,2023-05-08,Sports,49
+131,Tindouf,Shoes,119330,2023-05-29,Sports,22
+132,Tiaret,Clothes,125793,2023-06-27,Education,57
+133,Tizi Ouzou,Groceries,95816,2024-11-12,Beauty,43
+134,Skikda,Smartwatch,143371,2024-04-16,Tech,31
+135,El Bayadh,Cosmetics,122291,2023-07-20,Education,65
+136,Mostaganem,Shoes,42531,2023-02-20,Sports,55
+137,Béjaïa,Smartwatch,57326,2023-05-16,Food,45
+138,El Bayadh,Kitchen Tools,59512,2024-04-20,Education,52
+139,Oran,Electronics,126131,2023-06-05,Sports,56
+140,Souk Ahras,Smartwatch,14523,2024-06-19,Sports,45
+141,Tiaret,Clothes,37776,2023-02-04,Food,20
+142,Saïda,TV,25394,2023-01-04,Food,46
+143,Tlemcen,Smartphone,13706,2024-07-09,Sports,46
+144,Oran,Groceries,124723,2023-04-21,Beauty,23
+145,Oran,Headphones,139287,2023-12-05,Education,54
+146,Relizane,Shoes,79889,2024-10-13,Food,22
+147,Guelma,Groceries,64167,2023-10-21,Beauty,39
+148,Mila,Smartphone,104240,2023-09-29,Beauty,57
+149,Aïn Témouchent,Cosmetics,124079,2024-02-23,Beauty,54
+150,El Oued,Kitchen Tools,22189,2023-09-07,Home,32
+151,Aïn Témouchent,Perfume,4638,2024-07-23,Home,24
+152,Béjaïa,Kitchen Tools,68606,2023-11-04,Fashion,40
+153,Tiaret,Cosmetics,42292,2023-12-05,Tech,58
+154,Mostaganem,Books,66228,2024-02-11,Food,19
+155,Tlemcen,Kitchen Tools,63283,2023-04-05,Beauty,25
+156,Tamanrasset,Electronics,146024,2023-09-13,Home,32
+157,Bordj Bou Arreridj,Laptop,100378,2023-05-20,Food,65
+158,Skikda,Laptop,8604,2023-11-26,Education,57
+159,Ghardaïa,Groceries,107845,2023-04-17,Education,37
+160,Béchar,Shoes,36961,2023-05-24,Sports,46
+161,Mostaganem,Smartphone,145849,2024-01-08,Tech,33
+162,Médéa,Headphones,118296,2023-02-23,Beauty,59
+163,Adrar,Books,118554,2023-02-18,Tech,49
+164,Illizi,Laptop,1657,2023-01-27,Education,43
+165,Sidi Bel Abbès,Clothes,7755,2024-11-21,Education,29
+166,Oran,Headphones,116927,2024-12-29,Beauty,20
+167,Médéa,Groceries,85961,2023-12-10,Fashion,31
+168,Aïn Defla,Cosmetics,144372,2023-07-03,Sports,34
+169,Boumerdès,Clothes,28518,2024-08-27,Fashion,54
+170,Adrar,Smartwatch,46270,2023-12-31,Education,20
+171,Ghardaïa,Smartwatch,123059,2024-07-28,Beauty,55
+172,El Oued,Smartphone,71956,2023-07-14,Education,52
+173,Tizi Ouzou,Laptop,86973,2024-05-03,Fashion,38
+174,M'Sila,TV,110342,2023-10-22,Beauty,35
+175,Tlemcen,Laptop,35975,2023-04-29,Sports,48
+176,Tébessa,Kitchen Tools,114708,2024-06-07,Tech,65
+177,El Bayadh,Groceries,100772,2024-02-24,Tech,41
+178,Oum El Bouaghi,Electronics,44951,2023-10-14,Tech,36
+179,Tlemcen,Laptop,54614,2024-03-06,Fashion,49
+180,Mila,Sports Gear,28638,2023-08-03,Education,21
+181,Constantine,Shoes,138772,2024-01-19,Beauty,43
+182,Aïn Defla,Smartwatch,76739,2024-02-07,Home,50
+183,Tizi Ouzou,Books,110613,2024-09-07,Education,33
+184,Annaba,Smartwatch,103820,2024-04-03,Home,18
+185,Sidi Bel Abbès,Smartwatch,42247,2023-11-30,Beauty,29
+186,Boumerdès,Shoes,77022,2023-01-22,Tech,63
+187,Jijel,Smartphone,77471,2023-07-31,Beauty,48
+188,Khenchela,Perfume,38939,2024-08-25,Sports,18
+189,Illizi,TV,16594,2024-02-12,Tech,63
+190,M'Sila,Kitchen Tools,11945,2023-01-15,Fashion,51
+191,Ouargla,Clothes,68048,2024-03-22,Sports,23
+192,Skikda,Clothes,76966,2023-05-07,Food,61
+193,Tipaza,Kitchen Tools,52662,2023-04-19,Home,28
+194,Saïda,Clothes,148634,2024-06-16,Fashion,20
+195,Sidi Bel Abbès,Groceries,38302,2024-11-17,Beauty,33
+196,Laghouat,Cosmetics,46155,2024-06-04,Beauty,34
+197,Aïn Defla,Cosmetics,103192,2024-08-15,Food,23
+198,Bouira,Shoes,144999,2023-10-14,Education,57
+199,Aïn Defla,Kitchen Tools,59533,2024-12-05,Home,58
+200,Constantine,Laptop,59634,2024-08-11,Home,64
+201,Mila,Clothes,8308,2023-04-30,Home,22
+202,Laghouat,Groceries,39060,2024-10-18,Food,53
+203,Mila,Groceries,64911,2023-12-31,Education,18
+204,Oum El Bouaghi,Kitchen Tools,134240,2024-12-09,Tech,49
+205,Relizane,Kitchen Tools,104126,2024-08-30,Tech,57
+206,Saïda,Electronics,105647,2024-12-26,Beauty,64
+207,Annaba,Electronics,85646,2023-09-23,Education,34
+208,Relizane,Books,19832,2023-11-16,Education,32
+209,Sidi Bel Abbès,Clothes,29422,2024-07-28,Fashion,28
+210,Tipaza,Smartphone,149244,2024-08-08,Home,43
+211,Constantine,Smartphone,118811,2024-12-21,Food,55
+212,Bordj Bou Arreridj,Cosmetics,39144,2024-08-09,Sports,44
+213,Skikda,Electronics,14799,2023-10-01,Home,62
+214,Tizi Ouzou,Headphones,106762,2024-02-03,Tech,46
+215,Oum El Bouaghi,Shoes,95517,2024-02-03,Education,25
+216,Djelfa,Smartphone,111620,2024-08-12,Beauty,29
+217,Laghouat,Perfume,149943,2023-02-25,Sports,27
+218,Annaba,Groceries,149577,2024-12-18,Education,56
+219,Blida,Laptop,87825,2024-03-30,Beauty,25
+220,Tipaza,Books,81757,2024-11-24,Sports,40
+221,Tipaza,Shoes,51231,2024-11-22,Fashion,26
+222,Ouargla,Groceries,111130,2024-09-21,Sports,22
+223,Sidi Bel Abbès,Perfume,32723,2023-11-09,Education,30
+224,Jijel,Electronics,15938,2024-04-04,Food,54
+225,Adrar,Laptop,97962,2024-08-10,Sports,55
+226,Tiaret,Perfume,25067,2024-06-16,Beauty,28
+227,Khenchela,Smartphone,79712,2024-03-29,Home,52
+228,Saïda,Laptop,51676,2024-08-04,Food,31
+229,Aïn Defla,Books,133490,2024-12-27,Tech,27
+230,Djelfa,Kitchen Tools,103381,2023-11-06,Beauty,30
+231,Mila,Smartwatch,132028,2024-02-07,Education,38
+232,Jijel,TV,28745,2024-11-03,Fashion,23
+233,Aïn Témouchent,Cosmetics,107260,2023-08-25,Home,26
+234,Constantine,Sports Gear,98694,2023-11-23,Beauty,62
+235,Boumerdès,Headphones,67989,2023-12-24,Home,34
+236,Boumerdès,Kitchen Tools,36335,2023-08-29,Tech,55
+237,Tipaza,Cosmetics,86455,2024-06-02,Fashion,58
+238,Batna,TV,117226,2024-05-07,Beauty,32
+239,Jijel,Perfume,134142,2024-04-01,Beauty,37
+240,Sidi Bel Abbès,Sports Gear,23152,2023-05-04,Education,44
+241,Oran,Shoes,84401,2023-02-26,Tech,20
+242,Tébessa,Cosmetics,96193,2024-09-02,Beauty,49
+243,Médéa,Books,15141,2023-12-05,Food,18
+244,Naâma,Smartphone,68567,2023-06-23,Fashion,64
+245,M'Sila,Smartphone,29611,2023-07-27,Sports,51
+246,Aïn Témouchent,TV,60424,2024-05-12,Home,36
+247,Mila,Sports Gear,9369,2024-03-22,Tech,36
+248,El Tarf,Cosmetics,119192,2023-01-22,Fashion,22
+249,Mostaganem,Shoes,6391,2024-12-13,Home,21
+250,Annaba,Headphones,18456,2024-10-16,Beauty,45
+251,Skikda,Electronics,61029,2024-03-12,Sports,31
+252,Alger,Headphones,99966,2023-11-30,Fashion,20
+253,Mostaganem,Perfume,116392,2024-09-26,Beauty,57
+254,Batna,Laptop,97544,2023-09-17,Fashion,18
+255,Tébessa,Perfume,57709,2024-10-16,Home,45
+256,El Bayadh,Kitchen Tools,29661,2023-10-22,Beauty,22
+257,Adrar,TV,34598,2024-10-28,Sports,40
+258,Relizane,Smartwatch,56554,2023-11-26,Education,19
+259,Tindouf,Books,71037,2023-10-30,Tech,27
+260,Aïn Témouchent,Smartwatch,82755,2023-06-14,Beauty,52
+261,Alger,Laptop,64967,2023-04-14,Tech,30
+262,Tizi Ouzou,Clothes,21620,2023-08-17,Beauty,36
+263,Souk Ahras,Books,70344,2023-04-04,Education,32
+264,Saïda,Sports Gear,129187,2023-01-05,Tech,20
+265,Ghardaïa,Smartwatch,81092,2023-01-26,Fashion,56
+266,Blida,Groceries,76620,2023-06-26,Sports,19
+267,Saïda,Smartwatch,38570,2023-06-22,Fashion,49
+268,Guelma,Perfume,100384,2023-09-04,Sports,46
+269,Saïda,Books,51163,2023-12-25,Sports,43
+270,Adrar,Smartphone,85174,2024-03-12,Tech,57
+271,Batna,Kitchen Tools,76243,2023-08-29,Education,42
+272,Boumerdès,Sports Gear,126250,2023-06-20,Education,56
+273,Illizi,Laptop,34205,2024-08-21,Food,27
+274,Tamanrasset,Laptop,8392,2023-04-06,Beauty,25
+275,Khenchela,Books,49697,2023-08-31,Food,18
+276,Mila,Sports Gear,124032,2023-05-14,Tech,25
+277,Khenchela,Smartphone,76354,2024-07-03,Fashion,59
+278,Skikda,Shoes,50888,2023-04-26,Food,65
+279,Tiaret,Laptop,22894,2023-04-27,Home,60
+280,Naâma,TV,105456,2024-02-03,Food,24
+281,Alger,Books,66827,2023-12-03,Home,56
+282,Mila,Perfume,92848,2024-01-27,Education,55
+283,Bouira,TV,107143,2023-02-01,Fashion,40
+284,Oran,Electronics,131851,2023-11-10,Food,62
+285,Tlemcen,Laptop,68485,2023-09-30,Fashion,47
+286,Tissemsilt,Smartwatch,82995,2023-09-03,Tech,54
+287,Biskra,TV,110673,2023-06-10,Home,27
+288,Adrar,Perfume,31194,2023-07-19,Home,21
+289,El Oued,Groceries,47456,2023-11-25,Beauty,59
+290,Annaba,Smartphone,128963,2024-09-04,Education,37
+291,Khenchela,TV,59756,2024-11-27,Tech,65
+292,Oran,Electronics,2621,2024-06-09,Tech,35
+293,El Tarf,Laptop,39853,2024-11-04,Fashion,56
+294,Tlemcen,Shoes,48043,2023-01-09,Sports,51
+295,Boumerdès,Clothes,19779,2023-03-19,Home,52
+296,Annaba,Books,37812,2024-09-11,Beauty,18
+297,El Bayadh,TV,48764,2024-04-06,Sports,63
+298,Aïn Témouchent,Perfume,149480,2023-12-03,Fashion,50
+299,M'Sila,Books,39215,2023-07-19,Education,36
+300,Chlef,Smartwatch,136596,2024-02-01,Education,36
+301,Skikda,Sports Gear,36488,2023-02-11,Home,44
+302,Naâma,Groceries,137037,2023-08-01,Home,47
+303,El Tarf,Electronics,75612,2024-01-11,Education,38
+304,Constantine,Clothes,101907,2023-09-30,Beauty,48
+305,Tindouf,Headphones,143458,2024-05-16,Fashion,42
+306,Djelfa,Sports Gear,52321,2023-04-02,Home,43
+307,Alger,Clothes,138278,2023-09-15,Tech,61
+308,Sétif,Smartphone,133487,2024-10-08,Beauty,55
+309,Mascara,Perfume,9221,2024-11-27,Fashion,50
+310,Mostaganem,Groceries,72204,2023-08-09,Home,27
+311,Sétif,Clothes,137124,2024-08-07,Tech,30
+312,Souk Ahras,Clothes,96650,2024-07-19,Sports,65
+313,Ghardaïa,Clothes,25528,2024-01-19,Tech,64
+314,Tiaret,Smartphone,7592,2024-09-21,Sports,22
+315,Oran,TV,3866,2024-08-16,Sports,35
+316,El Oued,Headphones,71986,2024-09-27,Education,45
+317,Médéa,TV,82308,2023-12-03,Sports,23
+318,Béjaïa,Electronics,17666,2023-03-20,Sports,62
+319,Tébessa,Groceries,71731,2024-07-22,Food,28
+320,Mila,Cosmetics,79471,2023-03-20,Tech,51
+321,Ouargla,Sports Gear,132683,2024-11-26,Tech,49
+322,El Tarf,Books,44216,2024-06-15,Sports,65
+323,Tiaret,Headphones,11318,2023-11-15,Beauty,18
+324,Tizi Ouzou,Groceries,92489,2023-03-07,Food,24
+325,Sidi Bel Abbès,Groceries,59743,2023-11-21,Food,44
+326,Djelfa,TV,58617,2023-09-01,Food,32
+327,Ghardaïa,Laptop,114826,2023-02-24,Home,56
+328,Tlemcen,Groceries,78256,2024-01-14,Beauty,42
+329,Médéa,Sports Gear,61830,2023-08-08,Sports,60
+330,Saïda,Shoes,56991,2023-03-17,Sports,59
+331,Guelma,Headphones,106198,2024-11-02,Home,27
+332,Biskra,Sports Gear,68393,2023-09-26,Food,54
+333,Béchar,Shoes,74706,2024-01-27,Education,46
+334,Tamanrasset,Perfume,67564,2023-07-06,Fashion,42
+335,Adrar,Cosmetics,107076,2023-11-26,Education,65
+336,Bordj Bou Arreridj,Laptop,133568,2023-04-27,Food,46
+337,Jijel,Cosmetics,24195,2023-01-14,Home,22
+338,M'Sila,Clothes,12890,2024-01-14,Sports,22
+339,Alger,Groceries,110061,2024-05-11,Education,58
+340,Tipaza,Headphones,101035,2023-04-30,Fashion,61
+341,Biskra,TV,97039,2024-04-17,Beauty,38
+342,Mila,Sports Gear,139047,2023-09-17,Tech,58
+343,Tiaret,Groceries,35294,2024-05-23,Food,29
+344,Illizi,TV,115606,2023-03-19,Beauty,40
+345,El Oued,Headphones,99715,2024-06-26,Tech,63
+346,Djelfa,Sports Gear,119819,2024-09-29,Beauty,49
+347,El Tarf,Kitchen Tools,57850,2024-08-30,Home,39
+348,Blida,Headphones,47704,2023-02-08,Sports,65
+349,Adrar,TV,82197,2024-06-17,Tech,18
+350,Tamanrasset,Cosmetics,123886,2024-06-04,Home,27
+351,Béjaïa,Kitchen Tools,37339,2024-06-30,Tech,55
+352,Ouargla,Smartwatch,110699,2024-03-18,Fashion,32
+353,Laghouat,Laptop,56647,2023-04-30,Food,52
+354,Oran,Cosmetics,11974,2024-04-08,Home,51
+355,Tizi Ouzou,TV,54971,2023-01-02,Education,44
+356,Jijel,TV,29725,2024-11-20,Tech,34
+357,El Oued,Electronics,26226,2024-10-08,Education,28
+358,Béjaïa,Smartphone,31718,2024-09-14,Fashion,36
+359,M'Sila,Smartphone,1684,2023-11-18,Beauty,63
+360,Annaba,Smartphone,16667,2024-08-19,Sports,45
+361,Guelma,Shoes,46769,2024-03-18,Education,26
+362,Sétif,Shoes,89340,2023-07-17,Tech,43
+363,Adrar,Smartwatch,70244,2023-10-23,Tech,37
+364,Djelfa,Cosmetics,44009,2023-10-23,Sports,19
+365,Tamanrasset,Headphones,94718,2023-08-27,Education,25
+366,Souk Ahras,Kitchen Tools,63411,2024-05-19,Food,20
+367,Ouargla,Cosmetics,39450,2023-11-18,Tech,30
+368,Béjaïa,Perfume,40460,2023-08-04,Fashion,26
+369,Chlef,Clothes,138887,2023-11-16,Education,25
+370,Béjaïa,Kitchen Tools,56929,2024-11-21,Fashion,30
+371,Annaba,Groceries,97730,2023-06-13,Fashion,30
+372,Ghardaïa,Shoes,97499,2024-01-08,Education,28
+373,Bouira,Smartwatch,5914,2024-03-14,Tech,34
+374,Sidi Bel Abbès,Cosmetics,6463,2024-07-24,Tech,43
+375,Tiaret,Kitchen Tools,93271,2024-09-25,Tech,20
+376,Biskra,Electronics,99041,2024-01-16,Education,23
+377,Mascara,Electronics,50582,2024-06-07,Beauty,22
+378,Mila,Clothes,15470,2023-05-24,Fashion,56
+379,Khenchela,Smartwatch,11017,2023-02-20,Fashion,39
+380,Aïn Témouchent,Groceries,37204,2024-05-14,Sports,51
+381,Boumerdès,TV,13760,2023-06-13,Education,53
+382,Sétif,Sports Gear,30300,2023-04-05,Education,38
+383,Relizane,Headphones,142893,2024-04-16,Sports,28
+384,Sidi Bel Abbès,Electronics,41167,2023-08-26,Education,27
+385,Tébessa,Electronics,53741,2024-12-06,Tech,36
+386,Médéa,Groceries,39088,2024-11-27,Beauty,31
+387,Blida,Headphones,123474,2023-05-31,Home,61
+388,Blida,Groceries,141107,2024-04-22,Food,52
+389,Skikda,Smartwatch,148007,2023-12-31,Fashion,21
+390,Constantine,Clothes,65959,2024-03-13,Tech,51
+391,Jijel,Groceries,93265,2024-10-25,Education,64
+392,Naâma,Groceries,29037,2023-09-12,Fashion,61
+393,Tissemsilt,Perfume,44976,2024-09-03,Beauty,64
+394,Relizane,Shoes,18500,2023-01-27,Tech,63
+395,Oum El Bouaghi,Shoes,70763,2023-11-11,Education,64
+396,Khenchela,Cosmetics,103541,2023-07-15,Home,53
+397,Ghardaïa,Laptop,71314,2023-08-03,Food,44
+398,Chlef,Smartphone,82228,2023-01-02,Sports,36
+399,Laghouat,Sports Gear,140912,2024-04-23,Home,45
+400,Tébessa,Kitchen Tools,37429,2024-06-08,Beauty,52
+401,Tindouf,TV,140352,2023-06-03,Education,60
+402,Mostaganem,Perfume,49243,2023-08-08,Sports,26
+403,Sidi Bel Abbès,Shoes,53174,2023-03-03,Fashion,31
+404,M'Sila,Clothes,61170,2023-07-22,Tech,27
+405,Oran,Clothes,20935,2024-04-30,Home,22
+406,Jijel,Smartwatch,66275,2024-06-09,Tech,32
+407,Aïn Témouchent,TV,15292,2023-08-09,Beauty,46
+408,Sidi Bel Abbès,Cosmetics,5545,2023-10-28,Education,58
+409,M'Sila,Groceries,44310,2023-06-23,Education,65
+410,Illizi,TV,48328,2023-03-11,Beauty,56
+411,Blida,Sports Gear,80979,2023-05-15,Fashion,53
+412,Chlef,Books,55303,2023-10-15,Food,59
+413,Djelfa,Cosmetics,1717,2023-09-22,Education,39
+414,Tamanrasset,Electronics,127684,2023-04-01,Beauty,27
+415,Mascara,Perfume,116326,2023-07-24,Food,23
+416,Mila,Smartwatch,140271,2024-06-08,Education,64
+417,Khenchela,TV,121702,2024-04-09,Tech,50
+418,Relizane,Sports Gear,115564,2023-12-09,Sports,37
+419,Bordj Bou Arreridj,Headphones,85935,2024-02-23,Education,20
+420,Laghouat,Cosmetics,111727,2024-07-30,Sports,36
+421,Tamanrasset,Perfume,42979,2024-10-23,Tech,54
+422,Mila,Clothes,62074,2024-02-05,Education,42
+423,El Bayadh,Headphones,11521,2024-03-20,Home,47
+424,Béjaïa,Smartwatch,64498,2024-05-03,Sports,43
+425,Saïda,Groceries,16817,2023-06-29,Beauty,42
+426,Ghardaïa,Smartphone,57067,2023-06-25,Food,19
+427,Aïn Témouchent,TV,77628,2024-10-06,Food,48
+428,Chlef,Smartphone,109833,2024-12-12,Home,52
+429,Khenchela,Books,72401,2023-05-03,Tech,44
+430,Alger,Kitchen Tools,57508,2023-12-31,Sports,59
+431,Laghouat,Sports Gear,39760,2023-09-18,Fashion,64
+432,Béchar,Electronics,60356,2023-01-05,Home,65
+433,Aïn Témouchent,Perfume,94385,2023-04-12,Food,36
+434,Laghouat,Laptop,118509,2023-09-13,Home,43
+435,El Tarf,Shoes,115622,2023-02-07,Food,37
+436,Ghardaïa,Smartphone,28792,2023-10-25,Home,18
+437,Mila,Groceries,129992,2024-03-13,Fashion,44
+438,Bordj Bou Arreridj,Shoes,47830,2023-08-28,Sports,65
+439,Saïda,Perfume,11018,2024-06-12,Food,35
+440,Djelfa,Sports Gear,145430,2024-09-02,Home,30
+441,Tipaza,Smartwatch,147502,2023-10-14,Education,24
+442,Tipaza,Books,52288,2024-10-22,Sports,60
+443,El Tarf,Headphones,118604,2024-11-21,Food,64
+444,Bouira,Books,101926,2024-09-05,Sports,27
+445,Tissemsilt,Cosmetics,128950,2023-12-26,Tech,34
+446,Boumerdès,Clothes,47649,2023-11-18,Home,44
+447,Bordj Bou Arreridj,Clothes,92825,2024-02-20,Food,60
+448,Tlemcen,Laptop,114240,2024-08-15,Fashion,18
+449,Mascara,Laptop,26336,2023-11-07,Sports,19
+450,Guelma,Smartwatch,106033,2024-05-03,Sports,43
+451,Sidi Bel Abbès,Cosmetics,11106,2023-07-16,Tech,61
+452,Tizi Ouzou,Books,138520,2024-08-19,Fashion,48
+453,Tlemcen,Groceries,112650,2023-01-15,Education,53
+454,Tissemsilt,Shoes,134761,2023-04-26,Education,42
+455,Constantine,Smartwatch,75828,2023-10-06,Sports,53
+456,El Bayadh,Smartphone,125769,2023-04-06,Food,34
+457,Tizi Ouzou,Groceries,108757,2024-09-27,Tech,19
+458,Tissemsilt,Clothes,93112,2023-11-12,Fashion,25
+459,Boumerdès,Sports Gear,69881,2023-05-23,Tech,33
+460,Batna,Laptop,25619,2023-10-15,Fashion,41
+461,Annaba,TV,60207,2024-04-13,Tech,58
+462,Laghouat,Groceries,115286,2023-01-24,Fashion,33
+463,Blida,Shoes,121108,2024-01-19,Food,58
+464,Alger,Smartphone,5468,2024-07-04,Home,40
+465,Djelfa,Electronics,101718,2023-04-11,Tech,25
+466,Aïn Defla,TV,3016,2023-12-29,Sports,44
+467,Biskra,Laptop,71324,2024-01-17,Food,55
+468,Béjaïa,Clothes,115986,2023-05-03,Education,53
+469,Illizi,Perfume,35925,2023-01-27,Sports,52
+470,El Bayadh,Cosmetics,58757,2023-01-28,Tech,49
+471,Ghardaïa,Perfume,44907,2023-10-13,Sports,23
+472,Guelma,Electronics,134340,2024-06-04,Sports,37
+473,Mostaganem,Smartwatch,94861,2024-02-02,Education,50
+474,Bordj Bou Arreridj,Kitchen Tools,109419,2024-06-06,Sports,41
+475,Oran,Groceries,90147,2023-05-12,Tech,34
+476,Mostaganem,Books,45600,2023-06-16,Sports,33
+477,Bouira,Sports Gear,135991,2024-02-19,Food,44
+478,Khenchela,Sports Gear,128067,2024-02-19,Beauty,24
+479,Blida,Smartphone,115241,2024-01-22,Tech,57
+480,El Tarf,Books,10149,2024-12-22,Beauty,51
+481,Annaba,Smartphone,97842,2023-11-06,Fashion,45
+482,Djelfa,Cosmetics,39842,2024-03-21,Fashion,33
+483,Tiaret,Kitchen Tools,139902,2023-03-26,Sports,30
+484,Bouira,Kitchen Tools,53085,2023-08-28,Home,60
+485,Mostaganem,Electronics,145609,2024-12-10,Home,47
+486,Tamanrasset,Clothes,32341,2024-04-29,Fashion,35
+487,Blida,Perfume,11735,2023-11-22,Education,57
+488,M'Sila,Smartwatch,59128,2023-03-22,Home,30
+489,Naâma,Books,17288,2024-12-27,Food,46
+490,Ghardaïa,Groceries,59749,2024-11-22,Tech,63
+491,Mascara,TV,115483,2024-04-19,Home,56
+492,Adrar,Clothes,50422,2024-01-18,Home,62
+493,Khenchela,Clothes,41425,2024-08-05,Tech,53
+494,Guelma,Sports Gear,46444,2024-01-25,Tech,59
+495,Béjaïa,Shoes,71557,2023-06-13,Fashion,39
+496,Laghouat,Electronics,43258,2023-05-20,Education,54
+497,Tamanrasset,Laptop,42906,2024-09-23,Education,50
+498,Tindouf,Smartwatch,30667,2023-04-12,Education,61
+499,Blida,Headphones,24283,2023-12-14,Food,19
+500,M'Sila,Headphones,76439,2023-05-31,Fashion,52
+501,Mostaganem,TV,14660,2024-07-23,Education,37
+502,Alger,Groceries,52738,2023-08-29,Home,50
+503,Relizane,Books,57625,2024-07-02,Fashion,35
+504,Tébessa,Headphones,122997,2024-04-27,Beauty,60
+505,Illizi,Smartphone,24173,2024-08-01,Home,26
+506,Blida,Clothes,121568,2023-03-28,Beauty,48
+507,Souk Ahras,Smartwatch,130764,2023-07-11,Food,46
+508,Saïda,Cosmetics,63516,2023-07-28,Home,27
+509,M'Sila,Kitchen Tools,93495,2024-08-28,Food,53
+510,Boumerdès,Cosmetics,25104,2023-01-08,Home,29
+511,Mascara,Books,8110,2023-04-22,Home,56
+512,El Bayadh,Kitchen Tools,66227,2023-09-25,Tech,26
+513,Jijel,Clothes,73306,2023-04-25,Home,60
+514,Sidi Bel Abbès,Cosmetics,45164,2023-10-25,Beauty,52
+515,Naâma,TV,31042,2023-03-23,Home,60
+516,Adrar,Shoes,119677,2024-01-09,Beauty,64
+517,Oran,Kitchen Tools,149123,2024-08-20,Fashion,64
+518,Ouargla,Smartphone,109620,2023-04-21,Tech,59
+519,M'Sila,Laptop,77937,2024-03-20,Tech,50
+520,Béchar,Sports Gear,106196,2024-08-23,Sports,39
+521,Djelfa,Shoes,52812,2024-01-06,Home,57
+522,El Bayadh,Cosmetics,133193,2024-10-30,Home,40
+523,Illizi,Smartwatch,145225,2024-11-03,Education,45
+524,El Bayadh,Groceries,28188,2024-03-09,Beauty,33
+525,Médéa,Shoes,149043,2024-06-09,Home,62
+526,Mila,Smartphone,69342,2023-07-18,Home,26
+527,Oran,Perfume,50970,2023-01-25,Sports,51
+528,Sétif,Books,40551,2024-07-23,Beauty,54
+529,Mila,Perfume,72129,2024-10-13,Sports,41
+530,Naâma,Books,51800,2024-12-17,Tech,37
+531,Jijel,Clothes,35042,2024-11-11,Sports,57
+532,Naâma,Headphones,35620,2024-06-12,Beauty,22
+533,Souk Ahras,Shoes,138861,2024-03-06,Education,48
+534,Tébessa,Smartphone,139472,2024-01-17,Home,54
+535,Tlemcen,Perfume,73255,2023-05-03,Tech,52
+536,Illizi,TV,18335,2024-10-01,Food,30
+537,Tiaret,Shoes,128468,2024-11-02,Fashion,52
+538,Oum El Bouaghi,Electronics,86077,2023-05-29,Education,56
+539,Mostaganem,Books,141581,2024-02-15,Education,38
+540,El Oued,Kitchen Tools,138671,2024-08-19,Sports,18
+541,Tamanrasset,Groceries,135207,2023-11-22,Sports,31
+542,Annaba,Electronics,21359,2023-06-14,Tech,59
+543,Relizane,Books,3929,2024-01-14,Fashion,58
+544,Aïn Defla,Smartphone,101873,2024-06-22,Education,36
+545,Blida,Laptop,133738,2023-01-01,Fashion,59
+546,Skikda,Perfume,68976,2024-07-15,Fashion,29
+547,Relizane,Headphones,84148,2024-10-06,Sports,28
+548,Oran,Books,53821,2024-07-20,Fashion,32
+549,Laghouat,Perfume,122830,2023-05-27,Fashion,52
+550,Alger,Laptop,96232,2023-11-24,Home,36
+551,Ghardaïa,Smartphone,48460,2024-01-23,Fashion,34
+552,Blida,Kitchen Tools,92485,2023-04-30,Education,44
+553,Laghouat,Electronics,43490,2023-04-18,Sports,45
+554,Tiaret,Sports Gear,51908,2023-12-29,Tech,63
+555,Bouira,Cosmetics,129074,2023-03-18,Home,41
+556,El Tarf,Cosmetics,82698,2024-03-28,Fashion,46
+557,Guelma,Cosmetics,119166,2023-09-23,Education,30
+558,Oum El Bouaghi,Shoes,100167,2023-09-04,Education,45
+559,Blida,TV,124738,2023-01-28,Home,24
+560,Tizi Ouzou,Sports Gear,31477,2023-03-27,Food,33
+561,Boumerdès,Kitchen Tools,50995,2024-05-20,Beauty,20
+562,Chlef,Smartphone,52582,2024-02-04,Food,28
+563,Bordj Bou Arreridj,Books,109467,2023-11-13,Beauty,31
+564,Sétif,Kitchen Tools,111760,2024-11-03,Education,50
+565,Adrar,Perfume,13375,2024-07-15,Sports,50
+566,Béchar,Perfume,54695,2023-01-11,Home,27
+567,Tindouf,Smartwatch,66248,2023-01-22,Food,48
+568,Tipaza,Perfume,75465,2023-07-11,Education,60
+569,Ghardaïa,Perfume,37759,2024-07-10,Beauty,25
+570,Khenchela,Headphones,81086,2023-05-13,Home,45
+571,Chlef,Cosmetics,27472,2024-06-15,Sports,53
+572,Saïda,Books,41644,2024-06-17,Beauty,42
+573,El Tarf,Sports Gear,86561,2024-08-26,Fashion,43
+574,Illizi,Headphones,118836,2024-04-05,Food,63
+575,Mila,Books,72836,2024-10-16,Food,23
+576,Aïn Defla,Clothes,31181,2024-03-04,Food,32
+577,Adrar,Shoes,77411,2023-02-25,Tech,45
+578,Oran,Kitchen Tools,27960,2024-01-19,Beauty,24
+579,Mascara,Electronics,31340,2024-01-26,Beauty,34
+580,Tiaret,Groceries,40396,2023-04-10,Fashion,19
+581,Sétif,Laptop,60575,2023-05-16,Food,54
+582,Boumerdès,Cosmetics,143890,2023-08-09,Beauty,37
+583,Tindouf,Cosmetics,48843,2024-09-27,Food,64
+584,Tipaza,Sports Gear,33100,2024-04-10,Tech,38
+585,Ouargla,Smartwatch,5004,2024-09-28,Sports,28
+586,Mila,Perfume,31518,2023-06-27,Beauty,58
+587,Djelfa,Shoes,50753,2024-06-02,Fashion,57
+588,Mascara,Electronics,73527,2023-01-30,Tech,57
+589,Aïn Témouchent,Headphones,35800,2024-06-07,Education,46
+590,Mascara,Books,97743,2023-01-06,Fashion,46
+591,Mila,Clothes,107851,2023-01-18,Fashion,55
+592,Laghouat,Books,20389,2024-07-18,Sports,28
+593,Blida,Headphones,63046,2023-06-28,Education,62
+594,Naâma,Smartphone,132263,2024-01-23,Beauty,61
+595,Skikda,Headphones,12791,2023-04-01,Beauty,45
+596,Oum El Bouaghi,Perfume,5678,2023-11-21,Education,27
+597,Aïn Témouchent,Clothes,32992,2024-08-09,Sports,27
+598,Bouira,Electronics,10094,2024-03-30,Fashion,20
+599,Blida,Smartwatch,101711,2023-09-30,Home,63
+600,Médéa,TV,3236,2023-08-02,Education,60
+601,Aïn Defla,Perfume,38156,2023-03-01,Beauty,25
+602,Sétif,Laptop,51580,2023-06-02,Fashion,38
+603,Chlef,Books,142394,2024-07-17,Education,48
+604,Chlef,Clothes,33542,2024-04-22,Home,38
+605,Batna,Shoes,9018,2023-08-13,Sports,37
+606,El Oued,Shoes,42065,2023-03-05,Fashion,37
+607,Boumerdès,Kitchen Tools,17556,2023-01-21,Beauty,32
+608,Batna,Books,119215,2023-06-20,Sports,60
+609,M'Sila,Electronics,101941,2024-05-27,Fashion,25
+610,Illizi,Headphones,71246,2024-03-07,Education,24
+611,Illizi,Books,59045,2023-06-25,Fashion,51
+612,Chlef,Sports Gear,86522,2023-03-25,Home,46
+613,Souk Ahras,Electronics,117817,2023-07-09,Sports,33
+614,Mascara,Electronics,104894,2024-03-09,Sports,23
+615,Saïda,Perfume,140364,2023-11-17,Education,21
+616,Aïn Defla,Shoes,126390,2024-07-12,Education,23
+617,Tlemcen,Kitchen Tools,87371,2024-11-04,Sports,32
+618,Saïda,Laptop,139764,2024-07-16,Tech,19
+619,Annaba,Laptop,10160,2024-08-26,Home,40
+620,Mila,Clothes,93339,2024-04-25,Education,45
+621,Bordj Bou Arreridj,Laptop,39115,2023-05-01,Food,26
+622,Ghardaïa,Clothes,62412,2024-05-14,Education,25
+623,Sidi Bel Abbès,Smartphone,81211,2023-12-17,Beauty,60
+624,Médéa,Smartwatch,83695,2024-03-08,Education,35
+625,Saïda,Shoes,75713,2024-05-21,Tech,52
+626,El Oued,Smartphone,40300,2024-02-20,Sports,64
+627,Alger,Clothes,9779,2023-11-16,Home,30
+628,Tlemcen,Smartphone,94919,2023-11-14,Fashion,46
+629,Alger,Sports Gear,87960,2023-09-06,Beauty,41
+630,Tizi Ouzou,Kitchen Tools,73618,2024-01-29,Education,45
+631,M'Sila,Groceries,129614,2023-06-14,Sports,60
+632,Khenchela,Sports Gear,102396,2024-06-25,Education,31
+633,Mostaganem,Perfume,85171,2024-05-26,Home,60
+634,Aïn Defla,Books,2890,2024-03-19,Sports,31
+635,Tlemcen,Clothes,134392,2024-03-26,Home,39
+636,Tamanrasset,Smartwatch,104682,2023-01-13,Beauty,54
+637,Aïn Témouchent,Smartphone,131526,2023-03-14,Fashion,58
+638,Bouira,Books,145564,2023-10-20,Education,49
+639,Béjaïa,Smartphone,54896,2023-10-15,Food,60
+640,Blida,Kitchen Tools,125483,2023-08-23,Fashion,50
+641,Boumerdès,Electronics,23095,2024-02-11,Food,20
+642,Skikda,Laptop,6910,2023-01-02,Sports,32
+643,El Oued,Clothes,138684,2024-06-27,Home,49
+644,Mila,Perfume,39802,2024-02-14,Tech,43
+645,Bouira,Laptop,13300,2024-08-24,Tech,30
+646,Adrar,Smartwatch,77474,2024-05-16,Food,58
+647,Souk Ahras,Books,82685,2023-09-01,Tech,18
+648,Tindouf,Smartwatch,126705,2023-10-06,Home,29
+649,Relizane,Electronics,24908,2024-11-26,Beauty,33
+650,Tipaza,Electronics,137383,2024-02-26,Fashion,18
+651,Naâma,Electronics,70721,2024-02-21,Tech,48
+652,Sétif,Smartwatch,23047,2023-09-13,Fashion,34
+653,Médéa,Clothes,21776,2024-09-20,Tech,56
+654,Béjaïa,Groceries,81029,2024-12-28,Home,26
+655,Ghardaïa,Kitchen Tools,2075,2024-12-16,Tech,29
+656,Boumerdès,Smartphone,67529,2024-11-30,Fashion,23
+657,Tamanrasset,Perfume,62415,2024-08-31,Tech,63
+658,Annaba,Perfume,50315,2023-02-12,Education,19
+659,Boumerdès,Perfume,54555,2024-12-15,Education,59
+660,Béchar,Clothes,82823,2023-09-21,Sports,60
+661,Illizi,Sports Gear,87797,2023-07-10,Fashion,46
+662,Naâma,TV,35256,2024-10-12,Tech,36
+663,Djelfa,Headphones,35783,2023-01-08,Tech,48
+664,Oran,Books,77035,2024-07-27,Education,56
+665,Biskra,Clothes,98116,2024-06-12,Fashion,20
+666,Jijel,Smartphone,100499,2024-09-16,Tech,26
+667,Bouira,Kitchen Tools,46462,2024-06-17,Food,21
+668,Médéa,Cosmetics,141329,2024-12-05,Tech,62
+669,Djelfa,Kitchen Tools,128977,2024-04-30,Sports,57
+670,Khenchela,Smartphone,60944,2024-03-29,Home,31
+671,El Oued,Groceries,7190,2024-11-06,Tech,20
+672,M'Sila,TV,54197,2023-04-06,Home,37
+673,El Tarf,TV,104930,2023-09-19,Sports,65
+674,Khenchela,Smartphone,92333,2023-01-14,Fashion,20
+675,Médéa,Books,38411,2024-03-04,Food,47
+676,El Bayadh,Shoes,3177,2024-11-19,Tech,33
+677,Tlemcen,Laptop,104798,2024-11-11,Tech,55
+678,Bordj Bou Arreridj,Electronics,4113,2023-12-01,Sports,38
+679,Djelfa,Sports Gear,105159,2023-01-19,Beauty,25
+680,Tlemcen,TV,128792,2023-05-15,Fashion,24
+681,Tlemcen,Smartwatch,43907,2024-07-14,Education,39
+682,Tipaza,Perfume,80981,2024-03-11,Sports,19
+683,Aïn Témouchent,Cosmetics,147452,2024-05-17,Education,40
+684,Tiaret,Smartphone,82637,2023-09-13,Fashion,46
+685,Béjaïa,Laptop,143602,2024-08-25,Food,60
+686,Adrar,Laptop,60899,2024-07-24,Beauty,48
+687,Sétif,TV,116266,2023-04-06,Tech,47
+688,Tizi Ouzou,Perfume,88945,2024-12-17,Sports,42
+689,Tamanrasset,Headphones,136630,2023-01-24,Fashion,48
+690,Médéa,Headphones,23783,2024-05-13,Education,50
+691,Mostaganem,Clothes,101287,2023-10-12,Beauty,27
+692,Guelma,Sports Gear,120839,2023-06-29,Fashion,21
+693,Oum El Bouaghi,Smartwatch,44258,2024-11-28,Tech,60
+694,Illizi,Sports Gear,87190,2023-08-21,Tech,38
+695,Béjaïa,Clothes,91391,2024-10-27,Food,45
+696,Oran,TV,50759,2023-07-09,Education,56
+697,M'Sila,Smartphone,2893,2024-07-25,Tech,49
+698,Ghardaïa,Cosmetics,141165,2023-12-27,Food,65
+699,Tizi Ouzou,Electronics,34921,2023-08-21,Sports,35
+700,El Tarf,Clothes,111391,2023-08-24,Home,27
+701,Béchar,Headphones,116899,2024-05-21,Home,44
+702,Aïn Témouchent,Groceries,56783,2023-03-24,Fashion,26
+703,Chlef,Groceries,29959,2024-08-12,Tech,23
+704,Annaba,Laptop,54485,2024-09-05,Beauty,29
+705,Tlemcen,Electronics,142868,2024-12-09,Home,19
+706,El Bayadh,Smartphone,144869,2024-01-17,Fashion,42
+707,Skikda,Clothes,6895,2024-04-13,Beauty,28
+708,El Bayadh,Clothes,15483,2023-12-16,Sports,41
+709,Skikda,Headphones,36710,2024-10-29,Fashion,64
+710,Blida,Clothes,11371,2024-05-24,Fashion,40
+711,Ghardaïa,Books,120436,2024-07-12,Home,61
+712,Batna,Smartphone,106198,2024-07-30,Education,34
+713,Béjaïa,Laptop,59389,2024-09-23,Fashion,52
+714,Aïn Témouchent,Books,122017,2024-08-04,Education,48
+715,Khenchela,Smartwatch,21657,2024-09-10,Education,57
+716,Béchar,Kitchen Tools,91575,2023-12-02,Fashion,57
+717,Tiaret,Sports Gear,10268,2023-12-20,Tech,64
+718,Khenchela,Smartwatch,97695,2023-03-03,Education,34
+719,Oum El Bouaghi,Electronics,9920,2024-07-12,Home,49
+720,El Oued,Cosmetics,9778,2024-06-01,Education,52
+721,Mostaganem,Kitchen Tools,15759,2023-09-15,Home,58
+722,Bordj Bou Arreridj,Laptop,81983,2024-02-08,Sports,47
+723,Chlef,Shoes,76749,2023-07-16,Beauty,44
+724,Tlemcen,Electronics,125299,2024-07-29,Food,48
+725,El Bayadh,Cosmetics,20137,2024-02-20,Beauty,34
+726,Tizi Ouzou,Electronics,10121,2024-11-29,Beauty,53
+727,Relizane,Kitchen Tools,73033,2023-02-09,Fashion,54
+728,Oran,Cosmetics,67540,2024-09-08,Fashion,51
+729,Tébessa,Smartwatch,75492,2024-11-01,Beauty,48
+730,Saïda,Books,134050,2024-10-21,Education,56
+731,Skikda,Clothes,41692,2024-12-24,Education,33
+732,El Tarf,Books,92699,2024-08-11,Sports,29
+733,Laghouat,Sports Gear,74792,2024-06-07,Home,26
+734,Naâma,Electronics,15399,2024-07-22,Tech,33
+735,Oran,Groceries,56977,2024-09-10,Tech,29
+736,Aïn Témouchent,Sports Gear,100060,2023-05-07,Education,30
+737,El Bayadh,Clothes,58270,2024-05-14,Sports,59
+738,Chlef,Kitchen Tools,33606,2023-03-25,Home,38
+739,Constantine,Kitchen Tools,121694,2024-03-26,Sports,27
+740,Aïn Defla,Kitchen Tools,142865,2023-08-18,Sports,51
+741,Bouira,Clothes,51833,2023-12-13,Beauty,41
+742,Bordj Bou Arreridj,Groceries,123756,2024-09-04,Education,55
+743,El Oued,Electronics,62849,2024-08-23,Home,22
+744,Tébessa,Laptop,75248,2024-09-28,Beauty,21
+745,Sétif,Laptop,69360,2023-12-23,Sports,44
+746,El Tarf,Groceries,83931,2023-10-30,Sports,50
+747,Bouira,Groceries,137060,2023-08-29,Home,54
+748,Tlemcen,Books,82113,2024-08-11,Home,20
+749,Tiaret,Sports Gear,42778,2024-08-06,Fashion,25
+750,El Bayadh,Sports Gear,141427,2023-05-28,Fashion,38
+751,Tlemcen,Perfume,59590,2024-05-04,Home,58
+752,Mascara,Smartwatch,122743,2023-03-12,Sports,59
+753,Chlef,Smartwatch,108569,2023-03-28,Food,39
+754,Bouira,Books,6235,2023-03-15,Beauty,51
+755,Alger,Laptop,17793,2024-07-27,Tech,56
+756,Alger,Smartphone,131823,2024-06-27,Fashion,45
+757,Laghouat,Kitchen Tools,32455,2023-01-21,Beauty,35
+758,Ghardaïa,Books,7332,2024-03-09,Beauty,56
+759,Batna,Cosmetics,71057,2023-04-27,Sports,27
+760,Bouira,Clothes,51423,2024-09-11,Home,46
+761,Batna,TV,18648,2024-03-28,Fashion,59
+762,Bordj Bou Arreridj,Smartphone,146614,2023-03-30,Fashion,21
+763,Tamanrasset,Books,95603,2023-05-19,Education,37
+764,Mascara,Books,29469,2023-10-09,Home,39
+765,Aïn Témouchent,Books,74632,2023-12-24,Food,62
+766,Bordj Bou Arreridj,Laptop,148336,2024-03-19,Fashion,60
+767,Mila,Electronics,14202,2024-12-23,Education,25
+768,Béchar,Laptop,56153,2024-03-08,Education,20
+769,Souk Ahras,Smartwatch,52829,2023-01-21,Tech,24
+770,Sidi Bel Abbès,Electronics,48241,2024-04-14,Fashion,24
+771,Tizi Ouzou,Sports Gear,125556,2024-08-18,Fashion,26
+772,Djelfa,TV,141556,2024-07-23,Sports,44
+773,Aïn Defla,Headphones,64223,2023-08-26,Home,46
+774,Médéa,Shoes,68777,2024-07-03,Tech,25
+775,Khenchela,Electronics,130526,2024-01-26,Fashion,40
+776,Tébessa,Clothes,104080,2023-07-21,Education,47
+777,Biskra,Cosmetics,114728,2023-10-05,Home,45
+778,Illizi,Clothes,80517,2024-02-16,Fashion,60
+779,Annaba,Books,94934,2023-07-29,Home,24
+780,Djelfa,Books,81437,2024-12-25,Beauty,21
+781,Tamanrasset,Laptop,100411,2024-06-11,Sports,31
+782,Guelma,Laptop,9503,2023-04-11,Beauty,24
+783,El Oued,Sports Gear,141057,2023-12-08,Education,37
+784,Mostaganem,Books,113731,2023-06-19,Food,20
+785,Mostaganem,Sports Gear,14092,2024-04-19,Education,45
+786,Boumerdès,Laptop,123452,2024-03-02,Home,33
+787,Adrar,Headphones,78751,2023-05-14,Home,53
+788,Béjaïa,Smartwatch,20974,2023-05-06,Sports,62
+789,Aïn Defla,Electronics,13618,2024-03-21,Education,46
+790,Biskra,Clothes,48539,2023-03-06,Home,51
+791,Bordj Bou Arreridj,Kitchen Tools,79256,2024-10-01,Beauty,62
+792,Relizane,Kitchen Tools,100364,2023-02-28,Sports,29
+793,Alger,Electronics,114456,2023-09-27,Sports,53
+794,Djelfa,Cosmetics,61338,2023-05-06,Beauty,53
+795,Jijel,Sports Gear,91790,2023-11-16,Sports,50
+796,El Oued,Smartphone,74296,2023-05-28,Home,46
+797,Khenchela,Cosmetics,32500,2024-04-20,Food,42
+798,Médéa,Shoes,97314,2023-11-19,Sports,29
+799,Sétif,Cosmetics,69651,2024-02-14,Home,41
+800,M'Sila,Shoes,124806,2023-03-28,Education,64
+801,Biskra,Cosmetics,142712,2023-11-13,Sports,42
+802,Khenchela,Groceries,116116,2024-02-18,Sports,55
+803,Alger,Smartphone,118982,2024-06-23,Beauty,54
+804,Constantine,Perfume,38584,2024-05-26,Tech,61
+805,El Tarf,Cosmetics,16875,2023-03-20,Fashion,48
+806,El Oued,Smartwatch,43957,2023-02-15,Sports,20
+807,Sidi Bel Abbès,Clothes,46807,2024-07-23,Food,38
+808,Boumerdès,Smartphone,5575,2024-07-29,Food,43
+809,Blida,Kitchen Tools,143081,2023-07-22,Education,54
+810,Oum El Bouaghi,Headphones,66612,2024-10-02,Tech,23
+811,Alger,Books,147724,2023-12-11,Home,45
+812,Médéa,Books,117656,2024-02-15,Tech,33
+813,Constantine,Shoes,25694,2023-06-13,Home,39
+814,Bouira,Sports Gear,62422,2023-10-10,Home,26
+815,M'Sila,TV,123702,2024-01-01,Fashion,28
+816,Bouira,Cosmetics,107494,2024-01-04,Home,20
+817,Tindouf,Books,78710,2024-02-15,Sports,36
+818,El Oued,Books,133895,2023-09-15,Food,39
+819,Tébessa,TV,5265,2023-08-17,Sports,64
+820,Tlemcen,Kitchen Tools,126255,2023-06-25,Sports,41
+821,Alger,Smartwatch,132968,2023-04-26,Sports,34
+822,Khenchela,Books,117075,2023-05-26,Sports,47
+823,Béjaïa,Shoes,39673,2023-07-03,Beauty,51
+824,Jijel,Cosmetics,82912,2024-01-18,Tech,50
+825,Guelma,Smartphone,4040,2023-12-31,Home,53
+826,Béjaïa,Electronics,5053,2024-01-17,Sports,38
+827,Mila,Kitchen Tools,64208,2024-03-04,Education,51
+828,Sidi Bel Abbès,Headphones,75548,2023-06-19,Sports,25
+829,Khenchela,Smartphone,131313,2024-01-18,Home,33
+830,Ouargla,Perfume,131205,2023-03-03,Tech,21
+831,Naâma,Kitchen Tools,15848,2024-10-16,Tech,33
+832,El Oued,Electronics,111629,2024-10-14,Home,48
+833,Adrar,TV,126989,2023-02-18,Fashion,22
+834,Tindouf,Books,115742,2024-04-01,Tech,60
+835,Béchar,Shoes,120928,2023-05-08,Home,30
+836,Ouargla,Sports Gear,100176,2024-05-27,Sports,55
+837,Tindouf,Kitchen Tools,86973,2023-01-07,Sports,54
+838,Aïn Defla,Clothes,74829,2023-12-19,Sports,27
+839,Guelma,Clothes,92285,2024-02-07,Food,18
+840,Oran,Electronics,148630,2024-09-02,Sports,47
+841,Saïda,Perfume,142805,2023-03-05,Home,28
+842,Biskra,Books,77274,2024-06-11,Food,63
+843,Chlef,Groceries,113663,2023-01-22,Beauty,58
+844,Naâma,Groceries,26238,2023-04-10,Beauty,37
+845,Tébessa,Smartphone,24217,2023-04-13,Beauty,55
+846,El Oued,Groceries,136088,2023-07-11,Home,54
+847,Mila,Kitchen Tools,15580,2023-07-03,Food,37
+848,Laghouat,Laptop,89643,2023-10-30,Education,26
+849,Souk Ahras,TV,133090,2024-08-11,Beauty,34
+850,Skikda,Cosmetics,134946,2024-01-10,Tech,64
+851,Blida,TV,51504,2024-03-23,Beauty,21
+852,Relizane,TV,137814,2023-01-19,Beauty,32
+853,Ghardaïa,Shoes,63388,2024-11-14,Food,64
+854,Tipaza,Headphones,147908,2023-09-03,Education,28
+855,Annaba,Laptop,88399,2024-04-15,Food,45
+856,Jijel,Cosmetics,56475,2024-09-07,Home,28
+857,El Oued,Laptop,92936,2024-12-15,Tech,59
+858,Tindouf,Shoes,38297,2024-04-14,Sports,58
+859,Béchar,Headphones,9607,2023-10-30,Tech,65
+860,Guelma,Laptop,43611,2023-04-21,Home,26
+861,Relizane,Smartwatch,43033,2024-06-30,Food,45
+862,Laghouat,Shoes,54357,2024-11-06,Tech,63
+863,Djelfa,Sports Gear,14225,2024-07-13,Education,27
+864,Béjaïa,Cosmetics,49646,2024-06-19,Beauty,31
+865,Biskra,Electronics,17215,2023-08-12,Education,27
+866,Tébessa,Kitchen Tools,92446,2023-02-04,Education,44
+867,Guelma,Headphones,108650,2024-07-19,Education,65
+868,Constantine,Books,79712,2024-12-24,Education,38
+869,Boumerdès,Shoes,47587,2023-05-18,Food,36
+870,Tiaret,Clothes,40004,2023-09-13,Home,27
+871,Alger,Shoes,62720,2023-11-12,Education,35
+872,Tissemsilt,Electronics,31755,2024-09-19,Tech,52
+873,Tissemsilt,Shoes,96196,2024-04-02,Tech,42
+874,El Oued,Smartwatch,135360,2023-02-10,Beauty,64
+875,M'Sila,Shoes,104243,2024-07-11,Home,47
+876,Bouira,Laptop,104759,2024-03-26,Beauty,34
+877,Bouira,Kitchen Tools,123460,2024-03-03,Sports,65
+878,Tipaza,Perfume,57055,2024-08-10,Tech,38
+879,Tizi Ouzou,Smartwatch,96981,2024-07-02,Sports,56
+880,Djelfa,Kitchen Tools,138212,2023-11-24,Sports,54
+881,Sétif,Shoes,76181,2023-04-07,Tech,39
+882,Oran,Books,7227,2024-03-30,Home,18
+883,Tamanrasset,Clothes,77528,2024-08-17,Sports,61
+884,Annaba,Electronics,65286,2023-12-17,Food,42
+885,Laghouat,Smartphone,64768,2023-02-13,Sports,19
+886,Mostaganem,Electronics,67867,2023-03-18,Education,40
+887,Ghardaïa,Electronics,59040,2023-02-13,Education,53
+888,Oran,Books,96844,2024-04-15,Food,57
+889,Sétif,Clothes,134287,2024-02-19,Sports,24
+890,Relizane,Kitchen Tools,32946,2023-07-12,Home,18
+891,El Bayadh,Groceries,148177,2023-02-14,Home,21
+892,Adrar,Sports Gear,125164,2023-12-29,Beauty,60
+893,Constantine,Shoes,142153,2023-03-06,Fashion,36
+894,Alger,Headphones,116864,2024-07-27,Fashion,44
+895,Chlef,Clothes,123764,2024-03-12,Fashion,29
+896,Guelma,Smartphone,146947,2024-08-09,Beauty,64
+897,Oum El Bouaghi,Laptop,71016,2024-08-24,Home,32
+898,Naâma,Groceries,17553,2023-09-11,Fashion,34
+899,Jijel,Laptop,111114,2024-08-23,Food,45
+900,Adrar,Sports Gear,89988,2023-04-22,Home,37
+901,Tébessa,Electronics,3906,2023-10-15,Food,39
+902,Khenchela,Perfume,134629,2024-05-05,Beauty,26
+903,Oran,Clothes,142816,2023-02-09,Tech,63
+904,M'Sila,Electronics,43354,2024-02-25,Education,43
+905,Adrar,Clothes,86533,2023-11-15,Tech,50
+906,Naâma,Groceries,75184,2023-07-21,Food,62
+907,Relizane,Headphones,83593,2023-09-24,Food,22
+908,Sétif,Shoes,77068,2024-03-22,Sports,27
+909,Laghouat,Books,11278,2023-12-28,Fashion,59
+910,Illizi,Groceries,40909,2024-09-17,Tech,22
+911,Constantine,Headphones,62296,2024-10-07,Fashion,48
+912,Khenchela,Laptop,77105,2023-07-13,Tech,26
+913,El Bayadh,Electronics,99659,2023-10-19,Tech,56
+914,Bouira,Electronics,47497,2023-07-02,Sports,22
+915,Blida,Electronics,146848,2024-01-10,Tech,30
+916,Ghardaïa,Groceries,28333,2024-09-05,Food,22
+917,Tiaret,Groceries,107763,2023-01-01,Food,59
+918,Laghouat,Groceries,29510,2023-04-13,Sports,28
+919,Médéa,Perfume,106695,2023-11-18,Sports,56
+920,Tébessa,Shoes,112496,2024-10-11,Sports,44
+921,Batna,TV,13669,2024-11-21,Sports,60
+922,Batna,Smartphone,90069,2023-09-30,Education,47
+923,Bouira,Smartwatch,70974,2023-09-12,Beauty,50
+924,Batna,Sports Gear,33257,2024-05-04,Home,27
+925,Tissemsilt,Clothes,95593,2024-10-19,Tech,28
+926,Constantine,Headphones,61094,2024-08-06,Beauty,21
+927,Jijel,Shoes,53423,2023-10-16,Fashion,50
+928,Adrar,Laptop,60742,2024-04-01,Home,65
+929,Tindouf,TV,103596,2023-06-01,Fashion,18
+930,Boumerdès,Clothes,30414,2023-03-19,Home,51
+931,Oran,Smartphone,122865,2023-02-20,Education,25
+932,Souk Ahras,Electronics,24834,2023-02-08,Food,62
+933,El Oued,Perfume,76358,2024-02-02,Education,27
+934,Souk Ahras,Books,142794,2024-04-27,Food,34
+935,Oum El Bouaghi,Perfume,134068,2024-11-29,Beauty,20
+936,Tizi Ouzou,Kitchen Tools,126178,2023-03-07,Beauty,63
+937,Laghouat,Shoes,130742,2024-04-28,Food,49
+938,Constantine,Shoes,80695,2023-06-16,Food,37
+939,Adrar,Smartphone,130824,2023-08-16,Home,30
+940,Tamanrasset,Groceries,36443,2023-02-01,Sports,39
+941,Sidi Bel Abbès,Books,61757,2024-02-25,Beauty,39
+942,Tindouf,Headphones,29898,2023-12-27,Food,38
+943,Ghardaïa,Groceries,101581,2023-07-29,Food,24
+944,Illizi,Headphones,68520,2023-04-17,Food,52
+945,Relizane,Groceries,105486,2023-09-21,Fashion,56
+946,Saïda,Electronics,37900,2023-08-04,Home,32
+947,El Tarf,Groceries,32968,2024-10-26,Beauty,43
+948,Oum El Bouaghi,Perfume,45327,2023-04-18,Fashion,49
+949,Oran,TV,62674,2023-01-29,Food,43
+950,Ghardaïa,Shoes,27085,2024-11-06,Education,27
+951,Adrar,Shoes,26174,2023-02-04,Fashion,42
+952,Aïn Témouchent,Shoes,103822,2023-01-14,Sports,46
+953,Batna,Smartwatch,128763,2023-03-23,Sports,31
+954,Oum El Bouaghi,Perfume,61012,2023-11-18,Tech,49
+955,Annaba,Cosmetics,92755,2023-03-09,Food,20
+956,El Bayadh,Cosmetics,107388,2023-08-24,Tech,34
+957,Médéa,Smartwatch,21627,2024-02-08,Beauty,22
+958,Annaba,Smartwatch,135593,2023-02-13,Sports,65
+959,Djelfa,Cosmetics,118896,2024-05-30,Education,47
+960,Alger,Cosmetics,105639,2023-11-19,Home,22
+961,Alger,Headphones,75609,2023-09-18,Home,49
+962,Batna,Electronics,26734,2023-06-03,Fashion,30
+963,El Bayadh,Electronics,112734,2023-07-18,Home,46
+964,Médéa,Smartphone,124207,2023-04-02,Tech,65
+965,Saïda,Sports Gear,73452,2023-08-19,Education,36
+966,El Tarf,Sports Gear,67503,2024-06-10,Education,18
+967,Mostaganem,Smartphone,46848,2024-03-07,Fashion,58
+968,Tlemcen,Kitchen Tools,124367,2023-09-05,Sports,33
+969,Tlemcen,Kitchen Tools,67160,2024-05-01,Tech,47
+970,Oum El Bouaghi,Kitchen Tools,104413,2023-01-08,Beauty,19
+971,Tébessa,Smartwatch,116443,2023-05-14,Home,37
+972,M'Sila,Cosmetics,78997,2023-02-26,Home,18
+973,Annaba,Shoes,86070,2023-01-03,Fashion,39
+974,Bordj Bou Arreridj,Kitchen Tools,49302,2024-08-15,Sports,56
+975,Oum El Bouaghi,Clothes,78119,2024-11-29,Home,36
+976,Djelfa,Electronics,119603,2023-05-24,Fashion,39
+977,Ghardaïa,Clothes,66135,2023-04-14,Sports,32
+978,El Oued,Kitchen Tools,32260,2023-05-20,Tech,54
+979,Tamanrasset,Smartwatch,1766,2023-06-23,Beauty,45
+980,Bordj Bou Arreridj,Cosmetics,9211,2024-11-14,Food,63
+981,Tindouf,TV,88969,2024-12-18,Home,32
+982,Jijel,Headphones,72062,2023-10-20,Home,41
+983,Khenchela,Electronics,102521,2023-09-21,Home,50
+984,Bouira,Headphones,23666,2024-12-30,Food,54
+985,Béchar,Electronics,33922,2024-08-29,Tech,19
+986,Relizane,Books,141156,2023-08-19,Fashion,63
+987,Ghardaïa,Kitchen Tools,84418,2024-05-14,Food,41
+988,Souk Ahras,Laptop,36228,2023-12-12,Sports,24
+989,Tiaret,Perfume,61653,2023-06-29,Tech,62
+990,Oum El Bouaghi,Perfume,31403,2024-05-06,Food,43
+991,Naâma,Headphones,14303,2023-04-02,Beauty,23
+992,Bordj Bou Arreridj,Electronics,100837,2024-09-08,Fashion,47
+993,Sidi Bel Abbès,Perfume,10006,2023-08-29,Beauty,50
+994,Chlef,Cosmetics,86999,2024-10-19,Tech,22
+995,El Oued,Clothes,136731,2023-01-02,Food,18
+996,Oran,Headphones,63627,2024-08-07,Fashion,25
+997,Blida,Laptop,104168,2024-08-12,Beauty,42
+998,Tipaza,Cosmetics,101525,2023-08-21,Beauty,60
+999,M'Sila,Cosmetics,130711,2023-03-27,Sports,62
+1000,Tamanrasset,Books,59265,2023-12-16,Sports,26
